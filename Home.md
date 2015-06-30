@@ -1,11 +1,10 @@
-Welcome to the spsmribbon wiki!
+Welcome to the MRibbon wiki!
 
-
-Activation
-Open settings
-Add SharePoint group to the list
-Remove SharePoint group from the list
-Check/uncheck Ribbon tabs
-Save changes 
+* Activation
+* Open settings
+* Add SharePoint group to the list
+* Remove SharePoint group from the list
+* Check/uncheck Ribbon tabs
+* Save changes 
 
 
