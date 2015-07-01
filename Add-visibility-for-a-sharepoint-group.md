@@ -1,4 +1,4 @@
-* Please open web site as user who can manage current web
+* Please open current web site as user who can manage current web
 * Please find a SharePoint group using picker. Enter group name:
 
 ![](https://raw.githubusercontent.com/wiki/Fabiarm/spsmribbon/img/img04.PNG)
