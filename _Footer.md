@@ -1,1 +1,1 @@
-Nikolay Selyutin (Fabiarm) 2015
+© 2015 Nikolay Selyutin (Fabiarm)
