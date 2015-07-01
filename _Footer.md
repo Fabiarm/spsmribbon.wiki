@@ -1,1 +1,1 @@
-Custom footer
+Nikolay Selyutin (Fabiarm) 2015
