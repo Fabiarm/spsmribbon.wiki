@@ -8,3 +8,5 @@ Welcome to the SPS.MRibbon wiki!
 1. [How does activate feature on SharePoint 2013?](https://github.com/Fabiarm/spsmribbon/wiki/Activation-feature)
 
 2. [How does open settings to management Ribbon tabs?](https://github.com/Fabiarm/spsmribbon/wiki/Open-settings-to-management-Ribbon-tabs)
+
+3. [How does add visibility for a sharepoint group?](https://github.com/Fabiarm/spsmribbon/wiki/Add-visibility-for-a-sharepoint-group)
