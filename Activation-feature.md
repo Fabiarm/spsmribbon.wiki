@@ -1,7 +1,7 @@
 1. Please open web site as **administrator**
 2. Open site features for current web
 
-![](https://1cfufw.dm2302.livefilestore.com/y2p_rdRWU6dfK8IuUatJoKL2-pAC-8eyTD2emirUXupG0bmKBM61bAnfHRwcskSLj6gUzYTrKJ3kD70BJs5aAdeEz0_UvMFYUhxRhNRmvOLuCIHPSmBmszTQ9JHQHd9eLDv5bwbr4z-MZ8QgYfkCUKEswQtSPKBdZhIju71T6sWbaE/img02.PNG?psid=1)
+![](https://onedrive.live.com/embed?cid=5A31D8F7A328CAA2&resid=5A31D8F7A328CAA2%2128531&authkey=AIwYjqiltr2W1jk)
 
 3. Activate the feature **Management of Ribbon**
 
